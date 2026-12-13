@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <AnalogueModels>
+        <AnalogueModel type="TwoRayInterferenceModel">
+            <parameter name="DielectricConstant" type="double" value="1.02"/>
+        </AnalogueModel>
+        <AnalogueModel type="SimpleObstacleShadowing" thresholding="true"/>
+        <AnalogueModel type="NakagamiFading">
+            <parameter name="constM" type="bool" value="false"/>
+        </AnalogueModel>
+    </AnalogueModels>
+    <Decider type="Decider80211p">
+        <parameter name="centerFrequency" type="double" value="5.890e9"/>
+    </Decider>
+</root>

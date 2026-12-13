@@ -1,0 +1,40 @@
+ELGS 0.001 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 73, 'attackers_total': 78}
+ELGS 0.0001 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 73, 'attackers_total': 78}
+ELGS 1e-05 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 72, 'attackers_total': 78}
+ELGS 1e-06 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-07 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-08 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-09 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-10 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-11 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-12 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-13 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-14 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-15 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS 1e-16 {'benign_opened': 0, 'benign_total': 380, 'attackers_opened': 71, 'attackers_total': 78}
+ELGS chosen alpha 0.001
+PKI 0.001 {'benign_opened': 2, 'benign_total': 388, 'attackers_opened': 66, 'attackers_total': 70}
+PKI 0.0001 {'benign_opened': 2, 'benign_total': 388, 'attackers_opened': 66, 'attackers_total': 70}
+PKI 1e-05 {'benign_opened': 2, 'benign_total': 388, 'attackers_opened': 64, 'attackers_total': 70}
+PKI 1e-06 {'benign_opened': 2, 'benign_total': 388, 'attackers_opened': 64, 'attackers_total': 70}
+PKI 1e-07 {'benign_opened': 2, 'benign_total': 388, 'attackers_opened': 64, 'attackers_total': 70}
+PKI 1e-08 {'benign_opened': 2, 'benign_total': 388, 'attackers_opened': 64, 'attackers_total': 70}
+PKI 1e-09 {'benign_opened': 2, 'benign_total': 388, 'attackers_opened': 63, 'attackers_total': 70}
+PKI 1e-10 {'benign_opened': 1, 'benign_total': 388, 'attackers_opened': 63, 'attackers_total': 70}
+PKI 1e-11 {'benign_opened': 0, 'benign_total': 388, 'attackers_opened': 63, 'attackers_total': 70}
+PKI 1e-12 {'benign_opened': 0, 'benign_total': 388, 'attackers_opened': 63, 'attackers_total': 70}
+PKI 1e-13 {'benign_opened': 0, 'benign_total': 388, 'attackers_opened': 63, 'attackers_total': 70}
+PKI 1e-14 {'benign_opened': 0, 'benign_total': 388, 'attackers_opened': 63, 'attackers_total': 70}
+PKI 1e-15 {'benign_opened': 0, 'benign_total': 388, 'attackers_opened': 63, 'attackers_total': 70}
+PKI 1e-16 {'benign_opened': 0, 'benign_total': 388, 'attackers_opened': 63, 'attackers_total': 70}
+PKI chosen alpha 0.001
+GS 0.7 {'benign_opened': 18, 'benign_total': 368, 'attackers_alarmed': 85}
+GS 0.8 {'benign_opened': 13, 'benign_total': 368, 'attackers_alarmed': 85}
+GS 0.9 {'benign_opened': 9, 'benign_total': 368, 'attackers_alarmed': 85}
+GS 0.95 {'benign_opened': 2, 'benign_total': 368, 'attackers_alarmed': 85}
+GS 0.97 {'benign_opened': 2, 'benign_total': 368, 'attackers_alarmed': 84}
+GS 0.98 {'benign_opened': 0, 'benign_total': 368, 'attackers_alarmed': 84}
+GS 0.99 {'benign_opened': 0, 'benign_total': 368, 'attackers_alarmed': 84}
+GS 0.995 {'benign_opened': 0, 'benign_total': 368, 'attackers_alarmed': 83}
+GS 0.999 {'benign_opened': 0, 'benign_total': 368, 'attackers_alarmed': 82}
+GS chosen tau_e 0.95

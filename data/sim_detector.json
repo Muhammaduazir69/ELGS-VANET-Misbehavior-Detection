@@ -1,0 +1,383 @@
+{
+ "PKI": {
+  "file": "<repo>/data/sim_rf_PKI.txt",
+  "tau": 0.5,
+  "tau_evid": 0.7,
+  "tau_evid_stat": 0.9,
+  "tpr": 0.574481,
+  "fpr": 5.4e-05,
+  "tpr_stat": 0.520687,
+  "fpr_stat": 7e-06,
+  "heldout_tpr": 0.6013514540672839,
+  "heldout_fpr": 0.0009002460737907903,
+  "heldout_stat_fpr": 0.003135285623219327,
+  "heldout_move_fpr": 0.0005039799422902601,
+  "n_train": 2647192,
+  "n_val": 1342243,
+  "malicious_share": 0.26965898679888256,
+  "cost_us": 2.57,
+  "alpha": 1e-15,
+  "calibration": {
+   "0.001": {
+    "benign_opened": 10,
+    "benign_total": 381,
+    "attackers_opened": 83,
+    "attackers_total": 84
+   },
+   "0.0001": {
+    "benign_opened": 7,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-05": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-06": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-07": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-08": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-09": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-10": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-11": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-12": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-13": {
+    "benign_opened": 5,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-14": {
+    "benign_opened": 4,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-15": {
+    "benign_opened": 3,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   },
+   "1e-16": {
+    "benign_opened": 3,
+    "benign_total": 381,
+    "attackers_opened": 82,
+    "attackers_total": 84
+   }
+  }
+ },
+ "GS": {
+  "file": "<repo>/data/sim_rf_GS.txt",
+  "tau": 0.5,
+  "tau_evid": 0.98,
+  "tau_evid_stat": 0.98,
+  "tpr": 0.287965,
+  "fpr": 3.3e-05,
+  "tpr_stat": 0.280383,
+  "fpr_stat": 1.6e-05,
+  "heldout_tpr": 0.3169234472797304,
+  "heldout_fpr": 0.000389688833466477,
+  "heldout_stat_fpr": 0.0016748838196787054,
+  "heldout_move_fpr": 0.0001541797851569536,
+  "n_train": 2172456,
+  "n_val": 1095400,
+  "malicious_share": 0.28478764058146994,
+  "cost_us": 4.72,
+  "alpha": 0.0001,
+  "calibration": {
+   "0.7": {
+    "benign_opened": 23,
+    "benign_total": 376,
+    "attackers_alarmed": 89
+   },
+   "0.8": {
+    "benign_opened": 11,
+    "benign_total": 376,
+    "attackers_alarmed": 87
+   },
+   "0.9": {
+    "benign_opened": 8,
+    "benign_total": 376,
+    "attackers_alarmed": 87
+   },
+   "0.95": {
+    "benign_opened": 4,
+    "benign_total": 376,
+    "attackers_alarmed": 87
+   },
+   "0.97": {
+    "benign_opened": 4,
+    "benign_total": 376,
+    "attackers_alarmed": 86
+   },
+   "0.98": {
+    "benign_opened": 2,
+    "benign_total": 376,
+    "attackers_alarmed": 86
+   },
+   "0.99": {
+    "benign_opened": 0,
+    "benign_total": 376,
+    "attackers_alarmed": 86
+   },
+   "0.995": {
+    "benign_opened": 0,
+    "benign_total": 376,
+    "attackers_alarmed": 85
+   },
+   "0.999": {
+    "benign_opened": 0,
+    "benign_total": 376,
+    "attackers_alarmed": 85
+   }
+  }
+ },
+ "ELGS": {
+  "file": "<repo>/data/sim_rf_ELGS.txt",
+  "tau": 0.5,
+  "tau_evid": 0.7,
+  "tau_evid_stat": 0.9,
+  "tpr": 0.862747,
+  "fpr": 3.6e-05,
+  "tpr_stat": 0.621581,
+  "fpr_stat": 8e-06,
+  "heldout_tpr": 0.8492521349382863,
+  "heldout_fpr": 0.00021259232335978166,
+  "heldout_stat_fpr": 0.00047591708466791565,
+  "heldout_move_fpr": 0.00016564808804397888,
+  "n_train": 2436589,
+  "n_val": 1233038,
+  "malicious_share": 0.29792401244050143,
+  "cost_us": 3.12,
+  "alpha": 1e-08,
+  "calibration": {
+   "0.001": {
+    "benign_opened": 6,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "0.0001": {
+    "benign_opened": 5,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-05": {
+    "benign_opened": 5,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-06": {
+    "benign_opened": 4,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-07": {
+    "benign_opened": 4,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-08": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-09": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-10": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-11": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-12": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-13": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-14": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 105,
+    "attackers_total": 108
+   },
+   "1e-15": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 105,
+    "attackers_total": 108
+   },
+   "1e-16": {
+    "benign_opened": 2,
+    "benign_total": 357,
+    "attackers_opened": 105,
+    "attackers_total": 108
+   }
+  }
+ },
+ "ELGS1": {
+  "file": "<repo>/data/sim_rf_ELGS.txt",
+  "tau": 0.5,
+  "tau_evid": 0.5,
+  "tau_evid_stat": 0.5,
+  "tpr": 0.8956693836586532,
+  "fpr": 0.00016699437067363375,
+  "tpr_stat": 0.7274706888279222,
+  "fpr_stat": 0.0004834640197011588,
+  "heldout_tpr": 0.8492521349382863,
+  "heldout_fpr": 0.00021259232335978166,
+  "heldout_stat_fpr": 0.00047591708466791565,
+  "heldout_move_fpr": 0.00016564808804397888,
+  "n_train": 2436589,
+  "n_val": 1233038,
+  "malicious_share": 0.29792401244050143,
+  "cost_us": 3.12,
+  "alpha": 1e-16,
+  "calibration": {
+   "0.001": {
+    "benign_opened": 29,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "0.0001": {
+    "benign_opened": 19,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "1e-05": {
+    "benign_opened": 19,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "1e-06": {
+    "benign_opened": 15,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "1e-07": {
+    "benign_opened": 13,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "1e-08": {
+    "benign_opened": 11,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "1e-09": {
+    "benign_opened": 10,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "1e-10": {
+    "benign_opened": 9,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "1e-11": {
+    "benign_opened": 9,
+    "benign_total": 357,
+    "attackers_opened": 107,
+    "attackers_total": 108
+   },
+   "1e-12": {
+    "benign_opened": 9,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-13": {
+    "benign_opened": 8,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-14": {
+    "benign_opened": 8,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-15": {
+    "benign_opened": 8,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   },
+   "1e-16": {
+    "benign_opened": 7,
+    "benign_total": 357,
+    "attackers_opened": 106,
+    "attackers_total": 108
+   }
+  }
+ }
+}

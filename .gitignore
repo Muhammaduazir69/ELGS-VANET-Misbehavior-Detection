@@ -1,0 +1,8 @@
+code/sim/results/
+code/sim/ppmd/simulations/runs/
+code/sim/ppmd/src/out/
+code/sim/ppmd/src/ppmd
+code/crypto/bench
+*.o
+__pycache__/
+*.pyc

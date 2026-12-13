@@ -1,0 +1,15 @@
+0.001 {'benign_opened': 29, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+0.0001 {'benign_opened': 19, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+1e-05 {'benign_opened': 19, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+1e-06 {'benign_opened': 15, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+1e-07 {'benign_opened': 13, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+1e-08 {'benign_opened': 11, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+1e-09 {'benign_opened': 10, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+1e-10 {'benign_opened': 9, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+1e-11 {'benign_opened': 9, 'benign_total': 357, 'attackers_opened': 107, 'attackers_total': 108}
+1e-12 {'benign_opened': 9, 'benign_total': 357, 'attackers_opened': 106, 'attackers_total': 108}
+1e-13 {'benign_opened': 8, 'benign_total': 357, 'attackers_opened': 106, 'attackers_total': 108}
+1e-14 {'benign_opened': 8, 'benign_total': 357, 'attackers_opened': 106, 'attackers_total': 108}
+1e-15 {'benign_opened': 8, 'benign_total': 357, 'attackers_opened': 106, 'attackers_total': 108}
+1e-16 {'benign_opened': 7, 'benign_total': 357, 'attackers_opened': 106, 'attackers_total': 108}
+ELGS1 {'tpr': 0.8956693836586532, 'fpr': 0.00016699437067363375, 'tpr_stat': 0.7274706888279222, 'fpr_stat': 0.0004834640197011588, 'alpha': 1e-16}

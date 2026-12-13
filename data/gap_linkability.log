@@ -1,0 +1,3 @@
+4231 gaps from 932 honest vehicles; coverage share 0.866; median gap 2.6 s
+linkable share: {'pseudonym60': 0.931, 'epoch5': 0.406, 'epoch10': 0.672, 'epoch30': 0.885, 'epoch60': 0.932, 'epoch120': 0.969}
+Eq.(12) mean prediction: {5: np.float64(0.4), 10: np.float64(0.662), 30: np.float64(0.871), 60: np.float64(0.932), 120: np.float64(0.963)}

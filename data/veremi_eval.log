@@ -1,0 +1,33 @@
+3917103 rows 225 runs 4s
+L 0 {'acc': 0.9273, 'prec': 0.989, 'rec': 0.6497, 'f1': 0.7843, 'fpr': 0.0018, 'auroc': 0.9049}
+L 2 {'acc': 0.9449, 'prec': 0.9954, 'rec': 0.7325, 'f1': 0.8439, 'fpr': 0.0009, 'auroc': 0.9389}
+L 5 {'acc': 0.9608, 'prec': 0.9973, 'rec': 0.8095, 'f1': 0.8936, 'fpr': 0.0006, 'auroc': 0.9628}
+L 10 {'acc': 0.968, 'prec': 0.9975, 'rec': 0.8445, 'f1': 0.9146, 'fpr': 0.0005, 'auroc': 0.9708}
+L 20 {'acc': 0.9728, 'prec': 0.9972, 'rec': 0.8689, 'f1': 0.9286, 'fpr': 0.0006, 'auroc': 0.9763}
+L 50 {'acc': 0.9767, 'prec': 0.9964, 'rec': 0.8886, 'f1': 0.9394, 'fpr': 0.0008, 'auroc': 0.9808}
+L inf {'acc': 0.9788, 'prec': 0.9976, 'rec': 0.8979, 'f1': 0.9451, 'fpr': 0.0005, 'auroc': 0.9826}
+model 0 DT 0.7818 0.8939
+model 0 NB 0.7424 0.8488
+model 0 LR 0.7042 0.8619
+model 0 kNN 0.7689 0.856
+model 0 MLP 0.7862 0.9026
+model 0 HGB 0.7867 0.9045
+model 0 RF 0.7843 0.9049
+rules 0 0.564
+model 10 DT 0.915 0.966
+model 10 NB 0.7844 0.9426
+model 10 LR 0.8307 0.9357
+model 10 kNN 0.8903 0.9327
+model 10 MLP 0.9124 0.9711
+model 10 HGB 0.9182 0.9739
+model 10 RF 0.9146 0.9708
+rules 10 0.7745
+model inf DT 0.944 0.9759
+model inf NB 0.8346 0.9567
+model inf LR 0.8566 0.9467
+model inf kNN 0.9179 0.9502
+model inf MLP 0.9385 0.9819
+model inf HGB 0.9476 0.9856
+model inf RF 0.9451 0.9826
+rules inf 0.798
+done 2281s

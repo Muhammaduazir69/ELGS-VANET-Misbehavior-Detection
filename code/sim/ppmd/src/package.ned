@@ -1,0 +1,2 @@
+package ppmd;
+@license(GPL);

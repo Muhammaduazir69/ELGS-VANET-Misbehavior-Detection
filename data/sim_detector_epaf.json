@@ -1,0 +1,66 @@
+{
+ "EPAF": {
+  "file": "<repo>/data/sim_rf_EPAF.txt",
+  "tau": 0.5,
+  "tau_evid": 0.7,
+  "tau_evid_stat": 0.9,
+  "tpr": 0.8357324099226843,
+  "fpr": 4.578068078161356e-06,
+  "tpr_stat": 0.6542991480843536,
+  "fpr_stat": 6.479873512869029e-06,
+  "heldout_tpr": 0.8535272965585037,
+  "heldout_fpr": 0.0006303189238666175,
+  "n_train": 2601401,
+  "n_val": 1307917,
+  "malicious_share": 0.2396034295496043,
+  "cost_us": 5.28,
+  "alpha": 0.0001,
+  "calibration": {
+   "0.7": {
+    "benign_opened": 2,
+    "benign_total": 382,
+    "attackers_alarmed": 83
+   },
+   "0.8": {
+    "benign_opened": 0,
+    "benign_total": 382,
+    "attackers_alarmed": 83
+   },
+   "0.9": {
+    "benign_opened": 0,
+    "benign_total": 382,
+    "attackers_alarmed": 83
+   },
+   "0.95": {
+    "benign_opened": 0,
+    "benign_total": 382,
+    "attackers_alarmed": 81
+   },
+   "0.97": {
+    "benign_opened": 0,
+    "benign_total": 382,
+    "attackers_alarmed": 81
+   },
+   "0.98": {
+    "benign_opened": 0,
+    "benign_total": 382,
+    "attackers_alarmed": 81
+   },
+   "0.99": {
+    "benign_opened": 0,
+    "benign_total": 382,
+    "attackers_alarmed": 81
+   },
+   "0.995": {
+    "benign_opened": 0,
+    "benign_total": 382,
+    "attackers_alarmed": 81
+   },
+   "0.999": {
+    "benign_opened": 0,
+    "benign_total": 382,
+    "attackers_alarmed": 81
+   }
+  }
+ }
+}

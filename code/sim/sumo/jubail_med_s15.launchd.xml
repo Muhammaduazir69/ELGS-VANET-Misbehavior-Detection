@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+  <basedir path=""/>
+  <copy file="jubail_dt.net.xml"/>
+  <copy file="jubail_med_s15.rou.xml"/>
+  <copy file="jubail_med_s15.sumo.cfg" type="config"/>
+</launch>
