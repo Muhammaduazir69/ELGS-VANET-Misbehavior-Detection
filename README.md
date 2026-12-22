@@ -179,7 +179,7 @@ If you use this code or data, please cite the article (details will be added on 
 
 ## Contact
 
-Muhammad Uzair, Department of Computer Science, COMSATS University Islamabad, Pakistan.
+Muhammad Uzair, Independent Researcher, Islamabad, Pakistan.
 Email muhammaduzairr69@gmail.com, ORCID [0009-0002-4104-2680](https://orcid.org/0009-0002-4104-2680).
 
 ## License
