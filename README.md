@@ -9,7 +9,7 @@
 Code, simulation scenario and processed results for the article
 
 > **Bassma G. Aldahlan and Muhammad Uzair**, "Epoch-Linkable Group Signatures for Privacy-Preserving
-> Misbehavior Detection in Vehicular Ad Hoc Networks," submitted to *Computer Communications* (Elsevier), 2026.
+> Misbehavior Detection in Vehicular Ad Hoc Networks," submitted to *Ad Hoc Networks* (Elsevier), 2026.
 
 The full deposit is on figshare: <https://doi.org/10.6084/m9.figshare.35308339>. It holds this code with the
 processed results, plus the raw OMNeT++ output of all 650 runs and the VeReMi-derived features, which are too
